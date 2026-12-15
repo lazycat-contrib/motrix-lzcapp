@@ -30,8 +30,8 @@ application:
 services:
   server:
     # motrixapp/motrix-server:2.0.0-beta.19
-    # upstream: motrixapp/motrix-server:2.6.0
-    image: registry.lazycat.cloud/czyt/motrixapp/motrix-server:7ad5ced800c47736
+    # upstream: motrixapp/motrix-server:2.6.1
+    image: registry.lazycat.cloud/czyt/motrixapp/motrix-server:81959e1e7348196b
     user: root
     environment:
       - MOTRIX_DATA_DIR=/data
